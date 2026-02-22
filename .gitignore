@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+coverage/
+.vscode/
+.idea/
+QUICKSTART.md
+README.md
+NEXT_STEPS.md
+PROJECT_SUMMARY.md
